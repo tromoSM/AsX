@@ -1,0 +1,50 @@
+#current{
+    color:rgba(8, 8, 8, 0.658);
+}
+#heading{
+    font-size: 20px;
+    font-weight: bold;
+}
+#progress{
+    background-color: rgb(23, 189, 255);
+}
+#progress,#progressstop{
+    border-radius: 50px;
+}
+#progressstop{
+    background-color: rgb(211, 0, 0);
+}
+QPushButton{
+    background: rgba(247, 247, 247, 0.082);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    padding: 3px 10px;
+    min-width: 25px;
+    max-width: 70px;
+    font-size: 12px;
+    min-height: 25px;
+    max-height: 25px;
+    cursor: pointer;
+}
+QPushButton:pressed{
+    background: rgba(247, 247, 247, 0.178);
+
+}
+QLineEdit{
+    background: rgba(247, 247, 247, 0.082);
+    min-height: 25px;
+    max-height: 25px;
+    font-size: 14px;
+    padding: 3px 10px;
+    color: white;
+    border-radius: 15px;
+}
+QLabel{
+    color: white;
+}
+#fullanswer{
+    padding: 5px 10px;
+    background-color: rgba(0, 0, 0, 0.096);
+    border-radius: 10px;
+}
